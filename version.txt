@@ -1,8 +1,7 @@
-version=0.2.1
+version=0.2.2
 date=2026-12-11
-note=곡 받기 · 업데이트 받기 때 창이 잠깐 '응답 없음' 되던 것 고침 (느린 인터넷에서도 멈추지 않게)
-note=인터넷 시계 · 인터넷 연결 확인도 기다리는 동안 멈추지 않게
-note=탭 · 상황 단추 아이콘을 크게
-url=https://github.com/zzelly/CastTune/releases/download/v0.2.1/CastTune_v0.2.1_Setup.exe
-sha256=26cf5343d0264830efa5e856c2bd1ff4f109989e818572017b26fbcf1e5a9eda
-size=7511708
+note=화면에 쓰기가 PC 화면이 아닌 TV 화면에 뜨게 (확장 모드)
+note=윈도 켤 때 CastTune 창이 바로 보이게 · 창이 제목 줄만 한 크기로 뜨던 것 고침
+url=https://github.com/zzelly/CastTune/releases/download/v0.2.2/CastTune_v0.2.2_Setup.exe
+sha256=07f71c4551dd56cd4abf715ca0e6c40b3fd628244a78b56b3d60ba8ab95f7b76
+size=7511915
