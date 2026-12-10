@@ -1,0 +1,15 @@
+# CastTune 배경음악 목록 — 곡 이름 | 느낌 | 파일 | 크기 | SHA256
+# 곡 파일은 GitHub 릴리즈 'music' 에. 줄을 빼면 안 받은 PC 에서는 안 보임 (받아 둔 PC 는 남음)
+# 모든 PC 에서 지우려면:  지움 | 파일이름.mp3
+Easy Lemon | 밝고 잔잔하게 | Easy_Lemon.mp3 | 5057420 | 2486b8ecfe4575f9ab31613a2c03c2ee45e6e5280301d05b4dd7237c9e1c2531
+Wallpaper | 배경음 | Wallpaper.mp3 | 8804339 | 9fa810e5193c88f1b360537366f210f16c2588106d5292f0659e9957fa274f96
+Bossa Antigua | 여유 · 보사노바 | Bossa_Antigua.mp3 | 9069455 | 322103dd6ac5fae4872122f91d32cccd4d964b86d300585a5a0cdfaf7048af5d
+Canon in D Major | 격식 · 클래식 | Canon_in_D_Major.mp3 | 11851012 | 9377b058b8c132d87e977f6c1a7686b18c59e5f3a0ae457cd39005680363fadc
+Carefree | 경쾌 · 우쿨렐레 | Carefree.mp3 | 6566713 | 8433b770a630d9b1594fd484442c677907ece899a4d149954cd2e74fd733e311
+Airport Lounge | 라운지 재즈 | Airport_Lounge.mp3 | 12309016 | e20d316b541c72690a3b0311c9f3d40fd00717359ab7567d7df82a9316c1dec4
+Life of Riley | 밝고 신나게 | Life_of_Riley.mp3 | 7533831 | 1916f05cd1860949f9241e17966d334c39852b531329e4a05802720bb154c564
+Local Forecast – Elevator | 가벼운 대기곡 | Local_Forecast_Elevator.mp3 | 7570404 | 8c46b44e65324bc339fbbc3e770611d671f6c74a40f3ec8dd50332c082b25cc9
+Gymnopedie No 1 | 차분한 피아노 | Gymnopedie_No_1.mp3 | 7487656 | 8cba6bb3da51066ad39520ec218a327bb6222d8fb32bc52f28a1e90b67756f70
+Meditation Impromptu 01 | 명상 · 휴식 | Meditation_Impromptu_01.mp3 | 7042622 | ac1332a12fe020cbeee206c7f33a82e29109d5ce63636e3302454e3bdfc36187
+Heartwarming | 따뜻 · 감동 | Heartwarming.mp3 | 2971312 | a621a943ab940567f4136060e0f1f0637038b8a03c10ff8926f956e1b2ef34e7
+Inspired | 희망차게 | Inspired.mp3 | 9156393 | 40b1af74145cedac77814d060155ad4658e04efa14d1b649decedc98fbb25f69
