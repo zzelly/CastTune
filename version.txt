@@ -1,9 +1,9 @@
-version=0.3.0
+version=0.3.1
 date=2026-12-11
-note=새 탭 [의례] — 국민의례를 정식 · 약식 절차대로 (경례 · 애국가 · 묵념), TV 에 태극기 · 사회자 멘트 · 앞 단계로
-note=국민의례 음원: 행정안전부 제공 20개 (교향악 · 국악, 맹세문 목소리 5가지) — 기본 4개는 들어 있고 나머지는 처음 쓸 때 받음
-note=업데이트를 받지 못할 때 이유를 알기 쉽게 알려 줌 (인터넷이 느리거나 막힌 경우)
-note=TV 화면 · 화면에 쓰기를 닫은 직후 주 창 글자가 바로 바뀌지 않던 것 고침
-url=https://github.com/zzelly/CastTune/releases/download/v0.3.0/CastTune_v0.3.0_Setup.exe
-sha256=a27b1ea7e8762fd7ae610423c9732d7dc087473173ddf9354241fade98604b4a
-size=11641121
+note=국민의례: 태극기를 먼저 띄우고, 단계마다 [다음] 으로 글 → 사회자 멘트 → [소리 틀기] 로 한 걸음씩
+note=국민의례: 맹세문은 경례곡이 나올 때 TV 에 · ← 로 한 걸음씩 뒤로 (첫 단계에서는 태극기만)
+note=국민의례: TV 화면 고르기 — 태극기 + 단계 글 · 태극기만 꽉 차게 · 띄우지 않음, 태극기 더 크게
+note=업데이트를 받지 못할 때 블로그 주소를 알려 주고 바로 열 수 있게
+url=https://github.com/zzelly/CastTune/releases/download/v0.3.1/CastTune_v0.3.1_Setup.exe
+sha256=1e607f7cbe5044788453ac2fa9de0a568f8aa3abc3986ce1f1c36a26c9b07102
+size=11640977
